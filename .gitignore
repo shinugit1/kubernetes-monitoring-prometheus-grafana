@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Kubernetes
+*.bak
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
