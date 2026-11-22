@@ -105,31 +105,7 @@ Architecture Diagram
 
 ---
 
-# 📸 Project Screenshots
 
-## Kubernetes Resources
-
-(Add kubectl get pods screenshot)
-
----
-
-## Running Nginx Application
-
-(Add Welcome to Nginx screenshot)
-
----
-
-## Grafana Dashboard
-
-(Add Cluster Dashboard screenshot)
-
----
-
-## Prometheus Metrics
-
-(Add PromQL query screenshot)
-
----
 
 # 🔍 Sample PromQL Queries
 
